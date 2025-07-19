@@ -1,0 +1,11 @@
+.venv
+.idea/
+
+# I don't think a PyCache will apear but just incase!
+__pycache__/
+
+# For developing on Mac OS.
+*.DS_Store
+
+# Just incase an API or other secret/enviroment variable is needed in the future.
+*.env
